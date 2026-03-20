@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Inputs e Formulários</title>
+</head>
+<body>
+    <h1>Formulários e Inputs em HTML</h1>
+    <form action="/registro" method="post">
+        <label for="nome">Nome:</label>
+        <input type="text" name="nome" placeholder="Digite seu primeiro nome" required />
+                
+        <label for="email">E-mail:</label>
+        <input type="email" name="email" placeholder="Digite seu e-mail" />
+
+        <label for="senha">Senha:</label>
+        <input type="password" name="senha" placeholder="Digite sua senha" />
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea name="mensagem" placeholder="Digite sua mensagem"></textarea>
+
+        <h2>Preferências</h2>
+        <p>Gênero:</p>
+
+        <input type="radio" name="genero" value="masculino" id="" />
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" name="genero" value="feminino" id="" />
+        <label for="feminino">Feminino</label>
+
+        <input type="radio" name="genero" value="outro" id="" />
+        <label for="outro">Outro</label>
+
+        <p>Interesses:</p>
+
+        <input type="checkbox" name="Interesses" value="música" id="" />
+        <label for="musica">Música</label>
+
+        <input type="checkbox" name="Interesses" value="esporte" id="" />
+        <label for="esporte">Esporte</label>
+
+        <input type="checkbox" name="Interesses" value="viagem" id="" />
+        <label for="viagem">Viagem</label>
+
+        <label for="cidades">Cidades:</label>
+        <select name="cidades" id="">
+            <option value="">Selecione uma cidade</option>
+            <option value="saopaulo">São Paulo</option>
+            <option value="rio">Rio de Janeiro</option>
+            <option value="belo horizonte">Belo Horizonte</option>
+            <option value="curitiba">Curitiba</option>
+            <option value="salvador">Salvador</option>
+        </select>
+
+        <label for="data-nascimento">Data de nascimento:</label>
+        <input type="date" name="data-nascimento" id="" />
+
+        <label for="hora-contato">Selecione o horário:</label>
+        <input type="time" name="hora-contato" id="" />
+
+        <label for="cores">Cores:</label>
+        <input type="color" name="cores" id="" />
+
+        <div>
+            <label for="arquivos">Enviar arquivos:</label>
+            <input type="file" name="arquivos" accept=".pdf, .png, .jpeg" id="" />
+        </div>
+        <div>
+            <label for="arquivos">Enviar arquivos:</label>
+            <input type="file" name="arquivos" accept=".pdf, .png, .jpeg" multiple id="" />
+        </div>
+
+        <div>
+            <input type="submit" name="enviar" value="Enviar">
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar Dados</button>
+        </div>
+    </form>
+</body>
+</html>
